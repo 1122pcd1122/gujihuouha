@@ -1,0 +1,48 @@
+# === Sensitive Config (API Keys) ===
+config.py
+**/config.py
+
+# === Large Model Files (>50MB, excluded from Git) ===
+*.bin
+*.pth
+*.pt
+*.klm
+*.model
+*.onnx
+*.safetensors
+**/GuWen-Bert/pytorch_model.bin
+**/roformer_v2_chinese_char_base/pytorch_model.bin
+**/model_best/
+**/jiayan_models/
+**/word2vec/*.model
+**/new_model/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# === Logs ===
+*.log
+
+# === Node / Frontend ===
+node_modules/
+npm-debug.log*
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Env ===
+.env
+*.env
